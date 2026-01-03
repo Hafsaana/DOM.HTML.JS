@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+    background-color: #95b2f7;
+}
+
+section, .card {
+    background: rgb(151, 216, 47);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* This class is added/removed via JS in your exercises */
+.highlight {
+    border: 3px rgb(103, 8, 8) solid;
+    padding: 5px;
+    font-weight: bold;
+}
+
+#myList li {
+    padding: 5px;
+    list-style-type: none;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
